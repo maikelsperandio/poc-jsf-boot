@@ -1,0 +1,20 @@
+joinfaces:
+  jsf:
+    project-stage: Development
+    facelets-skip-comments: true
+  faces-servlet:
+    url-mappings: "*.xhtml"
+
+#spring:
+#  mvc:
+#    view:
+#      prefix: /
+#      suffix: .xhtml
+
+#spring:
+#  main:
+#    application-type: servlet
+#
+#server:
+#  servlet:
+#    context-path: /
